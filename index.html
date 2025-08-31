@@ -1,0 +1,55 @@
+<link rel="stylesheet" href="random.css">
+
+
+<div id="one">
+    <h1 class="o1">Guess The Number From 1 To 10</h1>
+    <input id="red" class="o2" type="number" placeholder="Guess the number">
+    <button onclick="button()" class="but">Check</button>
+    <p id="ss">score:10</p>
+    <p>Result:</p>
+    <p style="color: white;" id="result"> </p>
+    <button onclick="play" id="play" style="display: none;">Play again</button>
+
+</div>
+<script>
+    var t=10
+
+    function button()
+    {
+        var a=Math.random()
+    var b=Math.floor(a*10)
+    var c=b+1
+        var d=document.getElementById("red")
+        var e=Number(d.value)
+        var ff=document.getElementById("ss")
+        
+        console.log(e)
+        var s=document.getElementById("result")
+        if(e==c)
+        {
+            s.textContent="your guess is right"
+            alert("You won....")
+
+        }
+        else
+        {
+            if(t>0){
+
+            s.textContent="your guess is wrong"
+            t=t-1
+            ff.textContent="score:"+t
+            }
+            else{
+                alert("Game Over...")
+                document.querySelector(".but").ariaDisabled=true
+                document.getElementById("play").style.display=inline
+
+
+            }
+
+        }
+
+    }
+
+
+</script>

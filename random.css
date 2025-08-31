@@ -1,0 +1,26 @@
+#one{
+    height: 400px;
+    width: 600px;
+    background-color: black;
+    color: snow;
+    
+}
+.o1{
+    padding: 20px;
+}
+.o2{
+    margin: 40px;
+    padding: 8px;
+    display: inline;
+}
+.but{
+    height: 90px;
+    width: 90px;
+    border-radius: 70px;
+    margin-left: 50px;
+    background-color:gray;
+    border-style: solid;
+    border-color: white;
+    transition: 2s;
+    
+}
